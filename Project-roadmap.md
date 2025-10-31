@@ -21,64 +21,32 @@ Pages to build:
 
 - authentication (login, signup, change password)
 
-
 - dashboard
 
-- list products
-- add product
-- edit product
+- products (list, add, edit)
 
+- category (list, add, edit)
 
-- list category
-- add category (modal)
-- edit category (modal)
-
-
-- list sale
-- add sale
-- edit sale
+- sale (list, add, edit)
 - view sale item (modal)
 
-
-- list purchase
-- add purchase
-- edit purchase
+- purchase (list, add, edit)
 - view purchase item (modal)
 
+- transaction (add, edit) -- covers other types such as returns, refunds, ...
 
-- add transaction (covers other types such as returns, refunds, ...)
-- edit transaction
+- customers (list, add, edit)
 
+- user roles (list, add, edit)
 
-- list customers
-- add customers
-- edit customers
+- users (list, add, edit) -- users are store employees
 
+- suppliers (list, add, edit)
 
-- list user roles
-- add user roles
-- edit user roles
+- payments (list, add, edit??)
 
-
-- list users (store employees)
-- add users
-- edit users
-
-
-- list suppliers
-- add suppliers
-- edit suppliers
-
-- list payments
-- add payments
-- edit payments ??
-
-
-- list reports
-- add reports
-
+- reports (list, add)
 
 - view audit trail
-
 
 - store settings
